@@ -1,0 +1,18 @@
+[gd_scene load_steps=2 format=3 uid="uid://bfly_enemy"]
+
+[ext_resource type="Script" path="res://entities/enemies/Enemy.gd" id="1_enemy"]
+
+[node name="Enemy" type="CharacterBody3D" groups=["enemy"]]
+script = ExtResource("1_enemy")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+
+[node name="NavigationAgent3D" type="NavigationAgent3D" parent="."]
+
+[node name="AggroArea" type="Area3D" parent="."]
+
+[node name="AggroShape" type="CollisionShape3D" parent="AggroArea"]

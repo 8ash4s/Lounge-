@@ -1,0 +1,17 @@
+[gd_scene load_steps=2 format=3 uid="uid://bfly_dwarf"]
+
+[ext_resource type="Script" path="res://entities/dwarves/Dwarf.gd" id="1_dwarf"]
+
+[node name="Dwarf" type="CharacterBody3D" groups=["dwarf"]]
+script = ExtResource("1_dwarf")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+
+[node name="NavigationAgent3D" type="NavigationAgent3D" parent="."]
+
+[node name="NameLabel" type="Label3D" parent="."]
+text = "???"

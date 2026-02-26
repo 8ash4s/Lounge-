@@ -1,0 +1,14 @@
+[gd_scene load_steps=2 format=3 uid="uid://bfly_dialoguebox"]
+
+[ext_resource type="Script" path="res://scenes/ui/DialogueBox.gd" id="1_dialoguebox"]
+
+[node name="DialogueBox" type="CanvasLayer"]
+script = ExtResource("1_dialoguebox")
+
+[node name="Panel" type="PanelContainer" parent="."]
+
+[node name="SpeakerLabel" type="Label" parent="Panel"]
+
+[node name="TextLabel" type="RichTextLabel" parent="Panel"]
+
+[node name="Choices" type="VBoxContainer" parent="Panel"]

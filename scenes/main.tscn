@@ -1,0 +1,33 @@
+[gd_scene load_steps=7 format=3 uid="uid://bfly_main"]
+
+[ext_resource type="Script" path="res://scenes/Main.gd" id="1_main"]
+[ext_resource type="PackedScene" path="res://scenes/ui/HUD.tscn" id="2_hud"]
+[ext_resource type="PackedScene" path="res://scenes/ui/DialogueBox.tscn" id="3_dlg"]
+[ext_resource type="PackedScene" path="res://scenes/ui/SkillTreeUI.tscn" id="4_sk"]
+[ext_resource type="PackedScene" path="res://scenes/ui/PauseMenu.tscn" id="5_pm"]
+
+[node name="Main" type="Node"]
+script = ExtResource("1_main")
+
+[node name="ZoneContainer" type="Node3D" parent="."]
+
+[node name="HUD" parent="." instance=ExtResource("2_hud")]
+
+[node name="DialogueBox" parent="." instance=ExtResource("3_dlg")]
+
+[node name="SkillTreeUI" parent="." instance=ExtResource("4_sk")]
+
+[node name="PauseMenu" parent="." instance=ExtResource("5_pm")]
+
+[node name="FadeOverlay" type="ColorRect" parent="."]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 0.0
+offset_top = 0.0
+offset_right = 0.0
+offset_bottom = 0.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+mouse_filter = 2

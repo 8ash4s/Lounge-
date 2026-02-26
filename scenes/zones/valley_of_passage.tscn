@@ -1,0 +1,16 @@
+[gd_scene load_steps=2 format=3 uid="uid://bfly_valley_o"]
+
+[ext_resource type="Script" path="res://scenes/zones/ValleyOfPassage.gd" id="1_valley"]
+
+[node name="ValleyOfPassage" type="Node3D"]
+script = ExtResource("1_valley")
+
+[node name="SpawnPoint_default" type="Marker3D" parent="."]
+
+[node name="Enemies" type="Node3D" parent="."]
+
+[node name="NPCs" type="Node3D" parent="."]
+
+[node name="AncientRuins" type="Node3D" parent="."]
+
+[node name="Watchtowers" type="Node3D" parent="."]

@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://bfly_vfx_telekinesis"]
+
+[ext_resource type="Script" path="res://scenes/vfx/TelekinesisVFX.gd" id="1_telekinesis"]
+
+[node name="TelekinesisVFX" type="GPUParticles3D"]
+script = ExtResource("1_telekinesis")

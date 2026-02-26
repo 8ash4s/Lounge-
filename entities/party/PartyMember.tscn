@@ -1,0 +1,16 @@
+[gd_scene load_steps=2 format=3 uid="uid://bfly_party"]
+
+[ext_resource type="Script" path="res://entities/party/PartyMember.gd" id="1_party"]
+
+[node name="PartyMember" type="CharacterBody3D"]
+script = ExtResource("1_party")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+
+[node name="AbilityExecutor" type="Node" parent="."]
+
+[node name="NavigationAgent3D" type="NavigationAgent3D" parent="."]

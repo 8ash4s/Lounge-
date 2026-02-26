@@ -1,0 +1,59 @@
+{
+  "start": {
+    "speaker": "Dwarf",
+    "text": "I was going to tell you. Eventually. The right moment never came.",
+    "next": "truth_2"
+  },
+  "truth_2": {
+    "speaker": "Dwarf",
+    "text": "I wasn't transported by accident. The government of Ithicar sent me. To find you. To bring you back.",
+    "next": "truth_3"
+  },
+  "truth_3": {
+    "speaker": "Dwarf",
+    "text": "But they wanted you as a weapon. That's not what I want. So I stalled. I told myself I'd figure out another way.",
+    "next": "player_react"
+  },
+  "player_react": {
+    "speaker": "",
+    "text": "",
+    "choices": [
+      {
+        "label": "\"...It doesn't change anything.\"",
+        "scores": { "empathy": 4 },
+        "flag": "dwarf_lie",
+        "flag_value": "forgiven",
+        "next": "forgiven"
+      },
+      {
+        "label": "\"Don't speak to me.\"",
+        "scores": { "authority": 3, "independence": 3 },
+        "flag": "dwarf_lie",
+        "flag_value": "severed",
+        "next": "severed"
+      },
+      {
+        "label": "\"Good. Now I know exactly what leverage I have.\"",
+        "scores": { "authority": 5, "creativity": 2 },
+        "flag": "dwarf_lie",
+        "flag_value": "used_against_him",
+        "next": "leverage"
+      }
+    ]
+  },
+  "forgiven": {
+    "speaker": "Dwarf",
+    "text": "...(He doesn't speak. But he looks like something heavy just lifted off him.)",
+    "next": "end"
+  },
+  "severed": {
+    "speaker": "Dwarf",
+    "text": "I understand. I'll stay. But I won't pretend I don't remember everything.",
+    "next": "end"
+  },
+  "leverage": {
+    "speaker": "Dwarf",
+    "text": "...(He says nothing. For once, he doesn't know what to say.)",
+    "next": "end"
+  }
+}

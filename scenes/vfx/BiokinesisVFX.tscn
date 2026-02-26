@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://bfly_vfx_biokinesis"]
+
+[ext_resource type="Script" path="res://scenes/vfx/BiokinesisVFX.gd" id="1_biokinesis"]
+
+[node name="BiokinesisVFX" type="GPUParticles3D"]
+script = ExtResource("1_biokinesis")

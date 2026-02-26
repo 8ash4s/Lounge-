@@ -1,0 +1,14 @@
+[gd_scene load_steps=2 format=3 uid="uid://bfly_mainmenu"]
+
+[ext_resource type="Script" path="res://scenes/ui/MainMenu.gd" id="1_mainmenu"]
+
+[node name="MainMenu" type="Control"]
+script = ExtResource("1_mainmenu")
+
+[node name="VBox" type="VBoxContainer" parent="."]
+
+[node name="TitleLabel" type="Label" parent="VBox"]
+
+[node name="NewGameBtn" type="Button" parent="VBox"]
+
+[node name="QuitBtn" type="Button" parent="VBox"]

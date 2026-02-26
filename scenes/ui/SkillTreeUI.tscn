@@ -1,0 +1,14 @@
+[gd_scene load_steps=2 format=3 uid="uid://bfly_skilltreeui"]
+
+[ext_resource type="Script" path="res://scenes/ui/SkillTreeUI.gd" id="1_skilltreeui"]
+
+[node name="SkillTreeUI" type="CanvasLayer"]
+script = ExtResource("1_skilltreeui")
+
+[node name="SkillTreePanel" type="PanelContainer" parent="."]
+
+[node name="BranchLabel" type="Label" parent="SkillTreePanel"]
+
+[node name="TierColumns" type="HBoxContainer" parent="SkillTreePanel"]
+
+[node name="CloseBtn" type="Button" parent="SkillTreePanel"]

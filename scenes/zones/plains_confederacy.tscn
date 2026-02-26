@@ -1,0 +1,16 @@
+[gd_scene load_steps=2 format=3 uid="uid://bfly_plains_c"]
+
+[ext_resource type="Script" path="res://scenes/zones/PlainsConfederacy.gd" id="1_plains"]
+
+[node name="PlainsConfederacy" type="Node3D"]
+script = ExtResource("1_plains")
+
+[node name="SpawnPoint_default" type="Marker3D" parent="."]
+
+[node name="Enemies" type="Node3D" parent="."]
+
+[node name="NPCs" type="Node3D" parent="."]
+
+[node name="MerchantCamp" type="Node3D" parent="."]
+
+[node name="ConquestTrigger" type="Area3D" parent="."]

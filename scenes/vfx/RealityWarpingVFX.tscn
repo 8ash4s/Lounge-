@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://bfly_vfx_realitywarping"]
+
+[ext_resource type="Script" path="res://scenes/vfx/RealityWarpingVFX.gd" id="1_realitywarping"]
+
+[node name="RealityWarpingVFX" type="GPUParticles3D"]
+script = ExtResource("1_realitywarping")

@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://bfly_vfx_chronoadjacent"]
+
+[ext_resource type="Script" path="res://scenes/vfx/ChronoAdjacentVFX.gd" id="1_chronoadjacent"]
+
+[node name="ChronoAdjacentVFX" type="GPUParticles3D"]
+script = ExtResource("1_chronoadjacent")

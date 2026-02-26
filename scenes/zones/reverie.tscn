@@ -1,0 +1,16 @@
+[gd_scene load_steps=2 format=3 uid="uid://bfly_reverie"]
+
+[ext_resource type="Script" path="res://scenes/zones/Reverie.gd" id="1_reveri"]
+
+[node name="Reverie" type="Node3D"]
+script = ExtResource("1_reveri")
+
+[node name="SpawnPoint_default" type="Marker3D" parent="."]
+
+[node name="Enemies" type="Node3D" parent="."]
+
+[node name="NPCs" type="Node3D" parent="."]
+
+[node name="RevolutionHub" type="Node3D" parent="."]
+
+[node name="ForestCore" type="Node3D" parent="."]

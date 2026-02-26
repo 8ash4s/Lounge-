@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://bfly_vfx_physical"]
+
+[ext_resource type="Script" path="res://scenes/vfx/PHYSICALVFX.gd" id="1_physical"]
+
+[node name="PHYSICALVFX" type="GPUParticles3D"]
+script = ExtResource("1_physical")

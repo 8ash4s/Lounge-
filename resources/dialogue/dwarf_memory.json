@@ -1,0 +1,12 @@
+{
+  "start": {
+    "speaker": "Dwarf",
+    "text": "You want to know what I remember? I remember everything. That's not a gift. It's a weight.",
+    "next": "memory_2"
+  },
+  "memory_2": {
+    "speaker": "Dwarf",
+    "text": "[memory_list]",
+    "next": "end"
+  }
+}

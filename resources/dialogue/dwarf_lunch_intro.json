@@ -1,0 +1,62 @@
+{
+  "start": {
+    "speaker": "???",
+    "text": "Psst. Hey. You can see me, can't you.",
+    "next": "dwarf_1"
+  },
+  "dwarf_1": {
+    "speaker": "???",
+    "text": "Don't look so alarmed. I'm not dangerous. I'm just... stuck. In your world. Which is a problem.",
+    "next": "dwarf_2"
+  },
+  "dwarf_2": {
+    "speaker": "???",
+    "text": "My name is not important right now. What IS important is that I need to get back to Ithicar. And I can't do it without you.",
+    "next": "player_choice_1"
+  },
+  "player_choice_1": {
+    "speaker": "",
+    "text": "",
+    "choices": [
+      {
+        "label": "\"...I'll help you.\"",
+        "scores": { "empathy": 5, "social": 3 },
+        "next": "yes_response"
+      },
+      {
+        "label": "\"Leave me alone.\"",
+        "scores": { "authority": 3, "independence": 4 },
+        "next": "no_response"
+      }
+    ]
+  },
+  "yes_response": {
+    "speaker": "Dwarf",
+    "text": "Ha. Just like that. No questions first? ...I can respect that. Or maybe I'm just relieved.",
+    "flag": "path_choice",
+    "flag_value": "democratic",
+    "next": "yes_2"
+  },
+  "yes_2": {
+    "speaker": "Dwarf",
+    "text": "Meet me at the north stairwell at the end of lunch. I'll explain everything. Well. Most things.",
+    "next": "end"
+  },
+  "no_response": {
+    "speaker": "Dwarf",
+    "text": "...",
+    "flag": "path_choice",
+    "flag_value": "authoritarian",
+    "next": "no_2"
+  },
+  "no_2": {
+    "speaker": "Dwarf",
+    "text": "Fine. I'll be here tomorrow. And the day after. You're the only one who can see me. I have nowhere else to go.",
+    "next": "no_3"
+  },
+  "no_3": {
+    "speaker": "Dwarf",
+    "text": "Take your time. But events don't wait.",
+    "next": "end"
+  }
+}

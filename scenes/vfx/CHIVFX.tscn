@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://bfly_vfx_chi"]
+
+[ext_resource type="Script" path="res://scenes/vfx/CHIVFX.gd" id="1_chi"]
+
+[node name="CHIVFX" type="GPUParticles3D"]
+script = ExtResource("1_chi")

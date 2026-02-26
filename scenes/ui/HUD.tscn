@@ -1,0 +1,24 @@
+[gd_scene load_steps=2 format=3 uid="uid://bfly_hud"]
+
+[ext_resource type="Script" path="res://scenes/ui/HUD.gd" id="1_hud"]
+
+[node name="HUD" type="CanvasLayer"]
+script = ExtResource("1_hud")
+
+[node name="TopBar" type="HBoxContainer" parent="."]
+
+[node name="GoldLabel" type="Label" parent="TopBar"]
+
+[node name="TimeLabel" type="Label" parent="TopBar"]
+
+[node name="BottomLeft" type="VBoxContainer" parent="."]
+
+[node name="HPBar" type="ProgressBar" parent="BottomLeft"]
+
+[node name="BottomCenter" type="HBoxContainer" parent="."]
+
+[node name="AbilitySlots" type="HBoxContainer" parent="BottomCenter"]
+
+[node name="Center" type="CenterContainer" parent="."]
+
+[node name="InteractPrompt" type="Label" parent="Center"]

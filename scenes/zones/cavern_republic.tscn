@@ -1,0 +1,18 @@
+[gd_scene load_steps=2 format=3 uid="uid://bfly_cavern_r"]
+
+[ext_resource type="Script" path="res://scenes/zones/CavernRepublic.gd" id="1_cavern"]
+
+[node name="CavernRepublic" type="Node3D"]
+script = ExtResource("1_cavern")
+
+[node name="SpawnPoint_default" type="Marker3D" parent="."]
+
+[node name="Enemies" type="Node3D" parent="."]
+
+[node name="NPCs" type="Node3D" parent="."]
+
+[node name="SurveillanceHub" type="Node3D" parent="."]
+
+[node name="DwarfEnclave" type="Node3D" parent="."]
+
+[node name="ConquestTrigger" type="Area3D" parent="."]

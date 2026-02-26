@@ -1,0 +1,20 @@
+[gd_scene load_steps=2 format=3 uid="uid://bfly_prologue"]
+
+[ext_resource type="Script" path="res://scenes/zones/PrologueSchool.gd" id="1_prolog"]
+
+[node name="PrologueSchool" type="Node3D"]
+script = ExtResource("1_prolog")
+
+[node name="SpawnPoint_default" type="Marker3D" parent="."]
+
+[node name="LunchTable_DwarfSpawn" type="Marker3D" parent="."]
+
+[node name="Classroom_A" type="Node3D" parent="."]
+
+[node name="Classroom_B" type="Node3D" parent="."]
+
+[node name="Hallway" type="Node3D" parent="."]
+
+[node name="Enemies" type="Node3D" parent="."]
+
+[node name="NPCs" type="Node3D" parent="."]
